@@ -1,6 +1,6 @@
 {
   "name": "1clxiso 图标库",
-  "description": "Loon 插件图标库，共435个图标",
+  "description": "Loon 插件图标库，共449个图标",
   "icons": [
     {
       "name": "AdblockPlus",
@@ -41,6 +41,10 @@
     {
       "name": "36Kr",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/36Kr.png"
+    },
+    {
+      "name": "3hk",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/3hk.jpg"
     },
     {
       "name": "51Job",
@@ -121,6 +125,10 @@
     {
       "name": "Asspp",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Asspp.png"
+    },
+    {
+      "name": "atour",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/atour.jpg"
     },
     {
       "name": "Audiomack",
@@ -355,6 +363,14 @@
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Damai.png"
     },
     {
+      "name": "damai",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/damai.jpg"
+    },
+    {
+      "name": "danmu",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/danmu.png"
+    },
+    {
       "name": "Darkroom",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Darkroom.png"
     },
@@ -381,6 +397,10 @@
     {
       "name": "Dewu",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Dewu.png"
+    },
+    {
+      "name": "dianping",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/dianping.jpg"
     },
     {
       "name": "didachuxing",
@@ -539,6 +559,10 @@
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Foodie.png"
     },
     {
+      "name": "freshippo",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/freshippo.jpg"
+    },
+    {
       "name": "GaoDing",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/GaoDing.png"
     },
@@ -621,6 +645,10 @@
     {
       "name": "hgdj",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/hgdj.png"
+    },
+    {
+      "name": "hilton",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/hilton.jpg"
     },
     {
       "name": "HMJC",
@@ -737,6 +765,10 @@
     {
       "name": "jingxi",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/jingxi.jpg"
+    },
+    {
+      "name": "jinjianghotels",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/jinjianghotels.jpg"
     },
     {
       "name": "Jump",
@@ -1067,6 +1099,10 @@
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/PayPal.png"
     },
     {
+      "name": "pcdn-block",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/pcdn-block.png"
+    },
+    {
       "name": "PDF_Expert",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/PDF_Expert.png"
     },
@@ -1227,6 +1263,10 @@
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/SafetyHome.png"
     },
     {
+      "name": "samsclub",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/samsclub.jpg"
+    },
+    {
       "name": "Scanner_Pro",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Scanner_Pro.png"
     },
@@ -1315,6 +1355,10 @@
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Spotify.png"
     },
     {
+      "name": "starbucks",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/starbucks.jpg"
+    },
+    {
       "name": "startup",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/startup.jpg"
     },
@@ -1345,6 +1389,10 @@
     {
       "name": "Taobao",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Taobao.png"
+    },
+    {
+      "name": "taobao",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/taobao.png"
     },
     {
       "name": "TaobaoTravel",
@@ -1393,6 +1441,10 @@
     {
       "name": "tinder",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/tinder.png"
+    },
+    {
+      "name": "tmall",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/tmall.jpg"
     },
     {
       "name": "TmallAutoCare",
@@ -1485,6 +1537,10 @@
     {
       "name": "WaCaiJiZhang",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/WaCaiJiZhang.png"
+    },
+    {
+      "name": "walmart",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/walmart.jpg"
     },
     {
       "name": "wangzheyingdi",
