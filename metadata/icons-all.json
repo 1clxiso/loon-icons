@@ -1,6 +1,6 @@
 {
   "name": "1clxiso 图标库",
-  "description": "Loon 插件图标库，共449个图标",
+  "description": "Loon 插件图标库，共454个图标",
   "icons": [
     {
       "name": "AdblockPlus",
@@ -113,6 +113,10 @@
     {
       "name": "AnyVideoBox",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/AnyVideoBox.png"
+    },
+    {
+      "name": "AppleNews",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/AppleNews.jpg"
     },
     {
       "name": "AppleWeather",
@@ -432,11 +436,11 @@
     },
     {
       "name": "Discovery+",
-      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Discovery+.png"
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Discovery%2B.png"
     },
     {
       "name": "Disney+",
-      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Disney+.png"
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Disney%2B.png"
     },
     {
       "name": "Dlabel",
@@ -573,6 +577,10 @@
     {
       "name": "GitHub",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/GitHub.png"
+    },
+    {
+      "name": "Gongkaoleida",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Gongkaoleida.jpg"
     },
     {
       "name": "goodnotes",
@@ -955,6 +963,10 @@
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/MicrosoftCopilot.png"
     },
     {
+      "name": "Midea",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Midea.jpg"
+    },
+    {
       "name": "migushiping",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/migushiping.png"
     },
@@ -1031,6 +1043,10 @@
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Nike.png"
     },
     {
+      "name": "NIO",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/NIO.jpg"
+    },
+    {
       "name": "nms",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/nms.jpg"
     },
@@ -1092,7 +1108,7 @@
     },
     {
       "name": "Paramount+",
-      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Paramount+.png"
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Paramount%2B.png"
     },
     {
       "name": "PayPal",
@@ -1393,6 +1409,10 @@
     {
       "name": "taobao",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/taobao.png"
+    },
+    {
+      "name": "TaobaoFlash",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/TaobaoFlash.png"
     },
     {
       "name": "TaobaoTravel",
