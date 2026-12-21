@@ -1,6 +1,6 @@
 {
   "name": "1clxiso 图标库",
-  "description": "Loon 插件图标库，共456个图标",
+  "description": "Loon 插件图标库，共457个图标",
   "icons": [
     {
       "name": "AdblockPlus",
@@ -201,6 +201,10 @@
     {
       "name": "Beike",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Beike.png"
+    },
+    {
+      "name": "BestPay",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/BestPay.png"
     },
     {
       "name": "BestWall",
