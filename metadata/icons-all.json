@@ -1,6 +1,6 @@
 {
   "name": "1clxiso 图标库",
-  "description": "Loon 插件图标库，共454个图标",
+  "description": "Loon 插件图标库，共455个图标",
   "icons": [
     {
       "name": "AdblockPlus",
@@ -917,6 +917,10 @@
     {
       "name": "Mango_TV",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Mango_TV.png"
+    },
+    {
+      "name": "Maoyan",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Maoyan.jpg"
     },
     {
       "name": "McDonalds",
