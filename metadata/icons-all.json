@@ -1,6 +1,6 @@
 {
   "name": "1clxiso 图标库",
-  "description": "Loon 插件图标库，共455个图标",
+  "description": "Loon 插件图标库，共456个图标",
   "icons": [
     {
       "name": "AdblockPlus",
@@ -1161,6 +1161,10 @@
     {
       "name": "PiPiXia",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/PiPiXia.png"
+    },
+    {
+      "name": "Pixiv",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Pixiv.png"
     },
     {
       "name": "Pornhub",
