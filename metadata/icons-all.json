@@ -1,6 +1,6 @@
 {
   "name": "1clxiso 图标库",
-  "description": "Loon 插件图标库，共457个图标",
+  "description": "Loon 插件图标库，共463个图标",
   "icons": [
     {
       "name": "AdblockPlus",
@@ -93,6 +93,10 @@
     {
       "name": "AIWanJuan",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/AIWanJuan.png"
+    },
+    {
+      "name": "akile",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/akile.png"
     },
     {
       "name": "alibaba",
@@ -245,6 +249,10 @@
     {
       "name": "BooHee",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/BooHee.png"
+    },
+    {
+      "name": "BTG-Homeinns",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/BTG-Homeinns.jpg"
     },
     {
       "name": "ByteDance",
@@ -553,6 +561,10 @@
     {
       "name": "FinanceNews",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/FinanceNews.png"
+    },
+    {
+      "name": "flarum",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/flarum.png"
     },
     {
       "name": "FlyerTea",
@@ -1051,6 +1063,10 @@
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Nike.png"
     },
     {
+      "name": "ninebot",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/ninebot.png"
+    },
+    {
       "name": "NIO",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/NIO.jpg"
     },
@@ -1171,6 +1187,10 @@
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Pixiv.png"
     },
     {
+      "name": "PizzaHut",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/PizzaHut.png"
+    },
+    {
       "name": "Pornhub",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Pornhub.ico"
     },
@@ -1281,6 +1301,10 @@
     {
       "name": "RQrun",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/RQrun.png"
+    },
+    {
+      "name": "RT-MART",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/RT-MART.jpg"
     },
     {
       "name": "Safari",
