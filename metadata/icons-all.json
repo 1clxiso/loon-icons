@@ -1,6 +1,6 @@
 {
   "name": "1clxiso 图标库",
-  "description": "Loon 插件图标库，共463个图标",
+  "description": "Loon 插件图标库，共467个图标",
   "icons": [
     {
       "name": "AdblockPlus",
@@ -1175,6 +1175,10 @@
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/PinDuoDuo.png"
     },
     {
+      "name": "PingMe",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/PingMe.jpg"
+    },
+    {
       "name": "Pinterest",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Pinterest.png"
     },
@@ -1427,6 +1431,10 @@
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/SuZhouCitizenCard.png"
     },
     {
+      "name": "T3Go",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/T3Go.jpg"
+    },
+    {
       "name": "taikang",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/taikang.png"
     },
@@ -1635,6 +1643,10 @@
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/wenzhenbazi.jpg"
     },
     {
+      "name": "WeTalk",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/WeTalk.jpg"
+    },
+    {
       "name": "whostv",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/whostv.jpg"
     },
@@ -1769,6 +1781,10 @@
     {
       "name": "Yitian",
       "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/Yitian.png"
+    },
+    {
+      "name": "YMXK",
+      "url": "https://raw.githubusercontent.com/1clxiso/loon-icons/main/YMXK.jpg"
     },
     {
       "name": "YoudaoDict",
